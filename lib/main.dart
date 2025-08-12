@@ -35,6 +35,23 @@ class MyHomeContent extends StatelessWidget {
           onPressed: () {},
           child: const Text('Click Me'),
         ),
+        const SizedBox(height: 20),
+        ElevatedButton(
+          onPressed: () {
+            // Add your view logic here
+          },
+          child: const Text('View'),
+        ),
+        const SizedBox(height: 20),
+        ElevatedButton(
+          onPressed: () {
+            // Local ketyyy button logic here
+            ScaffoldMessenger.of(context).showSnackBar(
+              const SnackBar(content: Text('Local ketyyy pressed!')),
+            );
+          },
+          child: const Text('Local ketyyy'),
+        ),
       ],
     );
   }
@@ -42,3 +59,4 @@ class MyHomeContent extends StatelessWidget {
 /// hiiiiiiiiiii
 ////sommmuuu
 //// akkiiiiiii
+///jkhkhnhwhsujhwujh
