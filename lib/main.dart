@@ -31,6 +31,8 @@ class MyHomeContent extends StatelessWidget {
         const SizedBox(height: 20),
         const Text('This is a new text.'), // Added text
         const SizedBox(height: 20),
+        const Text('Another added text.'), // <-- Added this line
+        const SizedBox(height: 20),
         ElevatedButton(
           onPressed: () {},
           child: const Text('Click Me'),
@@ -42,3 +44,4 @@ class MyHomeContent extends StatelessWidget {
 /// hiiiiiiiiiii
 ////sommmuuu
 //// akkiiiiiii
+///hjbdjfshgjhgjsjgjfhjhsjgsrejhnerhtvnku5h
