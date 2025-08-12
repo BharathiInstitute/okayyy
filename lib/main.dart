@@ -12,11 +12,31 @@ class MainApp extends StatelessWidget {
     return const MaterialApp(
       home: Scaffold(
         body: Center(
-          child: Text('Hello World!'),
+          child: MyHomeContent(),
         ),
       ),
     );
   }
 }
+
+class MyHomeContent extends StatelessWidget {
+  const MyHomeContent({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        const Text('Hello World!'),
+        const SizedBox(height: 20),
+        ElevatedButton(
+          onPressed: () {},
+          child: const Text('Click Me'),
+        ),
+      ],
+    );
+  }
+}
 /// hiiiiiiiiiii
 ////sommmuuu
+//// akkiiiiiii
